@@ -1,2 +1,2 @@
-# my_app_by_dart
-มีไว้ฝึกเขียนแอป Dart ก่อนงานจริง
+A sample command-line application with an entrypoint in `bin/`, library code
+in `lib/`, and example unit test in `test/`.
